@@ -6,7 +6,7 @@ A directory for collecting, organising and archiving information about the 1989 
 网站：https://freedom8964.com （简体 / 繁體 / English）
 
 
-免费 VPN 翻墙浏览器（内置本站离线版）：https://dl.freedom8964.com/ （也可从 GitHub 发布页下载：https://github.com/Freecode100Year/UltraLightBrowser/releases/latest）
+免费 VPN 翻墙浏览器（内置本站离线版）：https://github.com/Freecode100Year/UltraLightBrowser/releases/latest （也可从下载站下载：https://dl.freedom8964.com/）
 
 ## 结构
 
