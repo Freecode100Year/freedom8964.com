@@ -1,10 +1,15 @@
 # freedom8964.com
 
+**GitHub 镜像站（每天自动更新）：https://freecode100year.github.io/freedom8964.com/**
+
+[![freedom8964.com GitHub 镜像站首页](docs/mirror-home.jpg)](https://freecode100year.github.io/freedom8964.com/)
+
+镜像站由本仓库的 GitHub Actions 每天自动生成：先备份网站的采集数据，再在 GitHub 上独立采集一次，然后用网站源码和两边的数据生成静态网站发布到 GitHub Pages。主站 freedom8964.com 打不开时，可以访问镜像站，内容与主站一致（简体 / 繁體 / English）。
+
 六四事件相关信息的采集、整理与归档导航站。本站不生产内容，每条记录都指向原始出处。
 A directory for collecting, organising and archiving information about the 1989 Tiananmen Square protests and massacre. Every record points to its original source.
 
 网站：https://freedom8964.com （简体 / 繁體 / English）
-
 
 免费 VPN 翻墙浏览器（内置本站离线版）：https://github.com/Freecode100Year/UltraLightBrowser/releases/latest （也可从下载站下载：https://dl.freedom8964.com/）
 
