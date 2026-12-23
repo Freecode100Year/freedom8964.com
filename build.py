@@ -16,7 +16,7 @@ import opencc
 ROOT = Path(__file__).parent
 DIST = ROOT / "dist"
 SITE = "https://freedom8964.com"
-VPN_URL = "https://github.com/Freecode100Year/UltraLightBrowser/releases/latest"  # 导航栏“免费VPN翻墙浏览器”
+VPN_URL = "https://dl.freedom8964.com/"  # 导航栏“免费VPN翻墙浏览器”（国内访问比 GitHub 下载顺畅）
 
 
 def last_updated():
