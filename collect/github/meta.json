@@ -1,5 +1,5 @@
 {
- "day": "2026-11-16",
+ "day": "2026-12-23",
  "cursor": 125,
  "added": [],
  "errors": [
@@ -8,7 +8,16 @@
  ],
  "rejected": [],
  "pending": [],
- "retry": [],
+ "retry": [
+  {
+   "title": "何俊仁8.18流水式集會罪成 再被吊銷律師執業資格12個月",
+   "url": "https://www.inmediahk.net/node/%E6%94%BF%E7%B6%93/%E4%BD%95%E4%BF%8A%E4%BB%81818%E6%B5%81%E6%B0%B4%E5%BC%8F%E9%9B%86%E6%9C%83%E7%BD%AA%E6%88%90-%E5%86%8D%E8%A2%AB%E5%90%8A%E9%8A%B7%E5%BE%8B%E5%B8%AB%E5%9F%B7%E6%A5%AD%E8%B3%87%E6%A0%BC12%E5%80%8B%E6%9C%88",
+   "date": "2026-12-22",
+   "kind": "articles",
+   "outlet": "香港独立媒体",
+   "tries": 1
+  }
+ ],
  "srcRetry": [],
- "updated": "2026-11-16"
+ "updated": "2026-12-23"
 }
