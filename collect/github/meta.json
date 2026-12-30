@@ -1,7 +1,13 @@
 {
- "day": "2026-12-29",
+ "day": "2026-12-30",
  "cursor": 125,
- "added": [],
+ "added": [
+  {
+   "kind": "videos",
+   "title": "焦點22:30｜30.12.2026｜鄒幸彤以「正」字總結2026年｜吳傑莊與黑工死亡地盤公司關係千絲萬縷｜港緬兩大人權及新聞自由侵害者會面  李家超冀加強合作",
+   "url": "https://www.youtube.com/watch?v=zClqdVphfkk"
+  }
+ ],
  "errors": [
   "公视新闻网 PNN：六四事件: 0 条",
   "民间历史档案库 China Unofficial Archives: HTTP 403"
@@ -17,16 +23,7 @@
   }
  ],
  "pending": [],
- "retry": [
-  {
-   "title": "何俊仁8.18流水式集會罪成 再被吊銷律師執業資格12個月",
-   "url": "https://www.inmediahk.net/node/%E6%94%BF%E7%B6%93/%E4%BD%95%E4%BF%8A%E4%BB%81818%E6%B5%81%E6%B0%B4%E5%BC%8F%E9%9B%86%E6%9C%83%E7%BD%AA%E6%88%90-%E5%86%8D%E8%A2%AB%E5%90%8A%E9%8A%B7%E5%BE%8B%E5%B8%AB%E5%9F%B7%E6%A5%AD%E8%B3%87%E6%A0%BC12%E5%80%8B%E6%9C%88",
-   "date": "2026-12-22",
-   "kind": "articles",
-   "outlet": "香港独立媒体",
-   "tries": 2
-  }
- ],
+ "retry": [],
  "srcRetry": [],
- "updated": "2026-12-29"
+ "updated": "2026-12-30"
 }
