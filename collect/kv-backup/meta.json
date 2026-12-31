@@ -1,11 +1,16 @@
 {
- "updated": "2026-12-30",
- "day": "2026-12-30",
+ "updated": "2026-12-31",
+ "day": "2026-12-31",
  "cursor": 125,
- "added": [],
+ "added": [
+  {
+   "kind": "videos",
+   "title": "焦點22:30｜30.12.2026｜鄒幸彤以「正」字總結2026年｜吳傑莊與黑工死亡地盤公司關係千絲萬縷｜港緬兩大人權及新聞自由侵害者會面  李家超冀加強合作",
+   "url": "https://www.youtube.com/watch?v=zClqdVphfkk"
+  }
+ ],
  "errors": [
-  "公视新闻网 PNN：六四事件: 0 条",
-  "BBC News: HTTP 429"
+  "公视新闻网 PNN：六四事件: 0 条"
  ],
  "finished": true,
  "srcRetry": []
