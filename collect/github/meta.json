@@ -1,7 +1,13 @@
 {
- "day": "2026-12-31",
+ "day": "2027-01-01",
  "cursor": 125,
- "added": [],
+ "added": [
+  {
+   "kind": "articles",
+   "title": "Hong Kong trade unionist Lee Cheuk-yan must be released | Letter",
+   "url": "https://www.theguardian.com/world/2027/jan/01/hong-kong-trade-unionist-lee-cheuk-yan-must-be-released"
+  }
+ ],
  "errors": [
   "公视新闻网 PNN：六四事件: 0 条",
   "民间历史档案库 China Unofficial Archives: HTTP 403"
@@ -10,5 +16,5 @@
  "pending": [],
  "retry": [],
  "srcRetry": [],
- "updated": "2026-12-31"
+ "updated": "2027-01-01"
 }
